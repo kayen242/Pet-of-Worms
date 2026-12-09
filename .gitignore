@@ -1,0 +1,7 @@
+dist/
+build/
+out/
+specs/
+__pycache__/
+*.spec
+.DS_Store
